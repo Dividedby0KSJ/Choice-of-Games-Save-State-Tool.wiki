@@ -1,2 +1,4 @@
-Welcome to the Choice-of-Games-Save-State-Tool wiki!
+# Welcome to the Choice-of-Games-Save-State-Tool wiki!
+
+Go to [Setup Page](https://github.com/Dividedby0KSJ/Choice-of-Games-Save-State-Tool/wiki/Setup) to learn how to setup Cog_Save_State_Tool
 
